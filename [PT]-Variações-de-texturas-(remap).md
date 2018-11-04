@@ -15,6 +15,6 @@ Lembre-se que o número no nome da textura não importa, é opcional e pode ser 
 Se você quisesse criar o remap para a textura `neckcross`, seria `neckcross_remap`, simplesmente.  
 
 ## Limitações
-**No momento só é possível usar 1 textura para remap, mas ela pode ter infinitas variações.  **
+**No momento só é possível usar 1 textura para remap, mas ela pode ter infinitas variações.**  
 
 (WIP)
