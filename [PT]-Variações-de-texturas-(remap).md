@@ -12,5 +12,9 @@ Crie a nova textura com o nome `bmydj_remap`, como na imagem abaixo (Magic.TXD):
 ![pedfuncs remap txd example](http://4.bp.blogspot.com/-NvejA8ElSOQ/W95ivoYFWPI/AAAAAAAAT14/1bIlmbCYMOgYrpHZ3Nys_YSz1iH-nTrsgCK4BGAYYCw/s1600/pedfuncs-remap-txd.png)  
 Você pode criar quantas texturas `_remap` quiser (é ilimitado).  
 Lembre-se que o número no nome da textura não importa, é opcional e pode ser qualquer coisa, a única coisa que importa é o que vem antes do `_remap`.  
+Se você quisesse criar o remap para a textura `neckcross`, seria `neckcross_remap`, simplesmente.  
+
+## Limitações
+**No momento só é possível usar 1 textura para remap, mas ela pode ter infinitas variações.  **
 
 (WIP)
