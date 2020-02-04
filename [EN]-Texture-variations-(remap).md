@@ -13,6 +13,4 @@ Remember that the number in the texture name doesn't matter, it's optional and c
 If you wanted to create the remap for texture `neckcross`, would be `neckcross_remap`, simply.  
 
 ## Limitations
-**At the moment it's only possible to use 1 texture for remap, but it can have infinite variations.**  
-
-(WIP)
+**At the moment it's only possible to use 4 textures for remap (if your mod uses more than 4 texture, something is wrong, decrease the texture usage of your mod), but it can have infinite variations.**  
